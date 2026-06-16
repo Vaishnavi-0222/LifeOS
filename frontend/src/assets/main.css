@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { @apply transition-all duration-200; }
+body { @apply bg-gradient-cyber text-white overflow-hidden; }
+.glass { @apply bg-white bg-opacity-10 backdrop-blur-glass border border-white border-opacity-20 rounded-lg; }
+.glass-dark { @apply bg-black bg-opacity-20 backdrop-blur-glass border border-white border-opacity-10 rounded-lg; }
+.glow-cyan { @apply shadow-glow-cyber; }
+.glow-purple { @apply shadow-glow-purple; }
+.neon-text { @apply text-neon-cyan drop-shadow-lg; }
+.neural-grid { background-image: linear-gradient(rgba(0, 212, 255, 0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(0, 212, 255, 0.03) 1px, transparent 1px); background-size: 50px 50px; }
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { @apply bg-grid-dark rounded-full; }
+::-webkit-scrollbar-thumb { @apply bg-cyber rounded-full; }
+::-webkit-scrollbar-thumb:hover { @apply bg-neon-cyan; }
+@keyframes pulse-glow { 0%,100% { opacity:1 } 50% { opacity:0.7 } }
+@keyframes float { 0%,100% { transform: translateY(0px);} 50% { transform: translateY(-10px);} }
+.pulse-glow { animation: pulse-glow 2s cubic-bezier(0.4, 0, 0.6, 1) infinite; }
+.float { animation: float 3s ease-in-out infinite; }
+.animate-in { @apply animate-fadeIn; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+.animate-fadeIn { animation: fadeIn 0.3s ease-out; }
